@@ -76,7 +76,7 @@ const FeatureJourney: React.FC = () => {
       <div className="relative z-10 flex flex-col space-y-24 mt-20">
         <FeatureStep
           icon={Sparkles}
-          title="Mint your pet (ERC-721A NFT, soulbound)"
+          title="Mint your pet (NFT, soulbound)"
           description="Each Petoverse companion is a unique, soulbound NFT, ensuring a truly personal connection."
           delay={0.2}
         />

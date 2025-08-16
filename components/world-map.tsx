@@ -44,7 +44,7 @@ const WorldMap: React.FC = () => {
       </h2>
 
       <p className="text-lg md:text-xl text-gray-300 mb-12 text-center max-w-3xl">
-        Zones built on Avalanche Subnets. Custom chains. Real stakes.
+        Zones built on Solana Blockchain. Real stakes.
       </p>
 
       <div className="relative w-full max-w-5xl aspect-video rounded-[3rem] overflow-hidden bg-gradient-to-br from-gray-900 to-black border border-gray-800 shadow-2xl">

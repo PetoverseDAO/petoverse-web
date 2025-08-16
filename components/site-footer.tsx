@@ -47,16 +47,7 @@ const SiteFooter: React.FC = () => {
           </Link>
         </div>
 
-        <div className="flex items-center space-x-4 text-gray-400 text-sm">
-          <span>Built on</span>
-          <Image
-            src="/assets/images/logos/avalanche.jpg"
-            alt="Avalanche"
-            width={50}
-            height={15}
-            className="opacity-70"
-          />
-        </div>
+       
 
         <p className="mt-8 text-gray-500 text-sm">&copy; {new Date().getFullYear()} Petoverse. All rights reserved.</p>
       </div>
